@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <div class="w-full min-h-screen bg-zinc-900 text-white ">
+        <div class="nav text-blue-400">
+            <a href="/read">Read User</a>
+        </div>
+        <h1 class="text-3xl traacking-tighter mb-3">User Details </h1>
+
+        <form action="/create" method="post" >
+            <input class="px-3 py-1 m-3 bg-transparent border border-zinc-700 rounded text-sm outline-none" type="text"
+                placeholder="name" name="name">
+
+            <input class="px-3 py-1 m-3 bg-transparent border border-zinc-700 rounded text-sm outline-none" type="email"
+                placeholder="email" name="email">
+
+            <input class="px-3 py-1 m-3 bg-transparent border border-zinc-700 rounded text-sm outline-none" type="text"
+                placeholder="image url" name="image">
+            <input class="px-3 py-1 m-3 bg-blue-400 border border-zinc-700 rounded text-sm outline-none" type="submit"
+                value="create user" >
+        </form>
+
+    </div>
+</body>
+
+</html>
